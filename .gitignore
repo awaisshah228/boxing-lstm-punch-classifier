@@ -1,0 +1,22 @@
+# raw footage and generated data
+data/raw_videos/*
+data/clips/*
+!data/raw_videos/.gitkeep
+!data/clips/.gitkeep
+
+# trained models / artifacts
+models/*.pt
+models/*.json
+
+# python
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+
+# yolo auto-downloaded weights
+*.pt
+!models/lstm_model.pt
+
+# os
+.DS_Store
